@@ -1,0 +1,164 @@
+table{
+    background-color: chocolate;
+    color: black;
+}
+.btn
+{
+    background-color: cornflowerblue;
+    text-decoration: solid;
+    padding: 10px 20px;
+}
+.btn:hover{
+    cursor: pointer;
+    color: darkred;
+}
+#tb
+{
+    width: 270px;
+    background-color: rgb(170, 211, 6);
+}
+#addtask:hover
+{
+    padding: 10px 10px;
+background-color: darkolivegreen;
+}
+.container
+{
+    width: 1000px;
+    height: 1000px;
+    display: flex;
+    align-items: start;
+    gap: 30px;
+}
+/* =========================
+   Tablet Devices
+========================= */
+
+@media screen and (max-width: 768px)
+{
+    h1{
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .container
+    {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    form
+    {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+    }
+
+    label
+    {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    #tb
+    {
+        width: 80%;
+        height: 35px;
+    }
+
+    #addtask
+    {
+        width: 120px;
+        padding: 10px;
+    }
+
+    table
+    {
+        width: 90%;
+    }
+
+    td
+    {
+        padding: 10px;
+        font-size: 18px;
+    }
+
+    .btn
+    {
+        padding: 8px 15px;
+    }
+}
+
+
+@media screen and (max-width: 480px)
+{
+    h1
+    {
+        font-size: 28px;
+    }
+
+    .container
+    {
+        width: 100%;
+        padding: 10px;
+        gap: 15px;
+    }
+
+    form
+    {
+        width: 100%;
+    }
+
+    label
+    {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    #tb
+    {
+        width: 95%;
+        height: 35px;
+    }
+
+    #addtask
+    {
+        width: 95%;
+        padding: 10px;
+    }
+
+    table
+    {
+        width: 100%;
+    }
+
+    tr
+    {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 15px;
+        border: 2px solid black;
+    }
+
+    td
+    {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+        padding: 12px;
+    }
+
+    .btn
+    {
+        width: 100%;
+        padding: 10px;
+    }
+}
+
